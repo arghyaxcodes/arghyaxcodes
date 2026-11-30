@@ -76,13 +76,13 @@ I'm **Arghya Ghosh**, a full-stack software developer based in Kolkata, India. C
 <!--START_SECTION:waka-->
 
 ```txt
-From: 21 November 2026 - To: 28 November 2026
+From: 22 November 2026 - To: 29 November 2026
 
-Other        16 hrs 31 mins        ████████████████▓░░░░░░░░   66.67 %
-JavaScript   3 hrs 42 mins         ███▓░░░░░░░░░░░░░░░░░░░░░   14.94 %
-TypeScript   1 hr 50 mins          ██░░░░░░░░░░░░░░░░░░░░░░░   07.45 %
-Markdown     1 hr 43 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   06.97 %
-JSON         24 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.67 %
+Other        17 hrs 2 mins         ████████████████▓░░░░░░░░   67.32 %
+JavaScript   3 hrs 42 mins         ███▓░░░░░░░░░░░░░░░░░░░░░   14.63 %
+TypeScript   1 hr 50 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   07.29 %
+Markdown     1 hr 43 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   06.82 %
+JSON         24 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.64 %
 ```
 
 <!--END_SECTION:waka-->
