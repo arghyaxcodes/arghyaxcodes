@@ -76,7 +76,7 @@ I'm **Arghya Ghosh**, a full-stack software developer based in Kolkata, India. C
 <!--START_SECTION:waka-->
 
 ```txt
-From: 28 November 2026 - To: 05 December 2026
+From: 29 November 2026 - To: 06 December 2026
 
 Other        3 hrs 49 mins         ███████████░░░░░░░░░░░░░░   43.94 %
 TeX          2 hrs 24 mins         ███████░░░░░░░░░░░░░░░░░░   27.73 %
